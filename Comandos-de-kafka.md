@@ -1,8 +1,8 @@
 Abrir una ventana de comandos con:
 
-bin\windows\zookeeper-server-start.bat config\zookeeper.properties
+_**bin\windows\zookeeper-server-start.bat config\zookeeper.properties**_
 
 
 Abrir una segunda ventana de comandos con:
 
-bin\windows\kafka-server-start.bat config\server.properties                                                                                                                   
+_**bin\windows\kafka-server-start.bat config\server.properties    **_                                                                                                               
