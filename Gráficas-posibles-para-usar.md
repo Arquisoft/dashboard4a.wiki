@@ -1,7 +1,2 @@
-Para votos generales:
+[Gráficas de Google](https://developers.google.com/chart/interactive/docs/gallery/barchart)
 
-[Gráfica de barras 1](https://jsfiddle.net/api/post/library/pure/)
-
-Para votos positivos y negativos:
-
-[Gráfica de barras 2](https://jsfiddle.net/api/post/library/pure/)
